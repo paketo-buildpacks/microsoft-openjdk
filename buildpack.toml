@@ -273,9 +273,9 @@ api = "0.7"
     id = "jdk"
     name = "Microsoft OpenJDK"
     purl = "pkg:generic/microsoft/openjdk@25.0.5?arch=arm64"
-    sha256 = "b201ec22ca3a4333189ebbb3aef65362136961b12f96544559661f7962851c19"
+    sha256 = "bae16f414b940455a6642580e3ba1d24f27e043892ead6cdfb5641332f6ce60d"
     stacks = ["*"]
-    uri = "https://aka.ms/download-jdk/microsoft-jdk-25.0.5.1-linux-aarch64.tar.gz"
+    uri = "https://aka.ms/download-jdk/microsoft-jdk-25.0.5.1-1-linux-aarch64.tar.gz"
     version = "25.0.5"
 
     [[metadata.dependencies.licenses]]
