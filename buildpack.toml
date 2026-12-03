@@ -159,9 +159,9 @@ api = "0.7"
     id = "jdk"
     name = "Microsoft OpenJDK"
     purl = "pkg:generic/microsoft/openjdk@11.0.33?arch=amd64"
-    sha256 = "835411604b321042db7191479d9039f45d138f3d505183e24c3fad1713ed7fc0"
+    sha256 = "30399204b543a16f398c21c2a6fbcf781e75f4eb1bf489ba419eb1c4d5e47337"
     stacks = ["*"]
-    uri = "https://aka.ms/download-jdk/microsoft-jdk-11.0.33-linux-x64.tar.gz"
+    uri = "https://aka.ms/download-jdk/microsoft-jdk-11.0.33.1-1-linux-x64.tar.gz"
     version = "11.0.33"
 
     [[metadata.dependencies.licenses]]
