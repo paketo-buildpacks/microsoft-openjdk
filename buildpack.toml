@@ -259,9 +259,9 @@ api = "0.7"
     id = "jdk"
     name = "Microsoft OpenJDK"
     purl = "pkg:generic/microsoft/openjdk@21.0.13?arch=arm64"
-    sha256 = "f85eb101982ca919acc17d779a80e89c0d3adc3f07b61860d31cdf26303ee2be"
+    sha256 = "33ab066b5a4b8a10ffe01c6eaf917abc426f35de00bf7bf748ff56806ccd81ea"
     stacks = ["*"]
-    uri = "https://aka.ms/download-jdk/microsoft-jdk-21.0.13.1-linux-aarch64.tar.gz"
+    uri = "https://aka.ms/download-jdk/microsoft-jdk-21.0.13.1-1-linux-aarch64.tar.gz"
     version = "21.0.13"
 
     [[metadata.dependencies.licenses]]
