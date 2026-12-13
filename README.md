@@ -1,3 +1,13 @@
+# Replaced by [`paketo-buildpacks/jvm-vendors`](https://github.com/paketo-buildpacks/jvm-vendors)
+
+The Paketo Buildpack for Microsoft OpenJDK is now built and released from the [`jvm-vendors`](https://github.com/paketo-buildpacks/jvm-vendors) repository, together with the nine other JVM vendor buildpacks.
+
+* The buildpack ID (`paketo-buildpacks/microsoft-openjdk`) and the image (`docker.io/paketobuildpacks/microsoft-openjdk`) stay the same.
+* Versions 5 and later are released from `jvm-vendors`. This repository holds the source of the earlier versions.
+* Please open new issues and pull requests in `jvm-vendors`. This repository will be archived.
+
+Read [One buildpack, ten JVM vendors](https://blog.paketo.io/posts/one-buildpack-ten-jvm-vendors/) for the details.
+
 # Paketo Buildpack for Microsoft OpenJDK
 
 ## Buildpack ID: `paketo-buildpacks/microsoft-openjdk`
